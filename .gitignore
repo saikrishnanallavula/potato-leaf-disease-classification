@@ -1,0 +1,7 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+PlantVillage-Dataset/
+# Large model files, created again by running the notebook
+results/selected_model.keras
+results/tflite/EfficientNetB0_32-bit.tflite
