@@ -65,7 +65,3 @@ Both earlier notebooks split the images at random, so photographs of one leaf co
 
 - `v1_frozen_grid_search.ipynb`: frozen networks and a nine-setting grid search
 - `v2_feature_extraction_vs_fine_tuning.ipynb`: feature extraction against fine-tuning
-
-## Use of generative AI
-
-The final notebook was written with Claude (Anthropic), starting from the two earlier notebooks. The README was also drafted with Claude. See the declaration in the report.
