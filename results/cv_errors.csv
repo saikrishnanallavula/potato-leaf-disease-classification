@@ -1,0 +1,4 @@
+Model,Images,Leaves,Wrong images,Leaves with an error,Blight called Healthy,Healthy called blight
+MobileNetV2,1936,484,66,37,21,8
+EfficientNetB0,1936,484,24,13,12,0
+MobileNetV3Small,1936,484,33,20,29,0

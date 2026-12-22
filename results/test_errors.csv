@@ -1,0 +1,11 @@
+Model,Approach,Image,Leaf,True,Predicted
+MobileNetV2,Fine-tuning,78,Early_blight:::203.0,Early Blight,Late Blight
+MobileNetV2,Fine-tuning,181,healthy:::30.0,Healthy,Late Blight
+MobileNetV3Small,Feature extraction,78,Early_blight:::203.0,Early Blight,Late Blight
+MobileNetV3Small,Feature extraction,100,Early_blight:::203.0,Early Blight,Late Blight
+EfficientNetB0,Feature extraction,24,Late_blight:::206.0,Late Blight,Healthy
+EfficientNetB0,Feature extraction,188,Late_blight:::206.0,Late Blight,Early Blight
+MobileNetV2,Feature extraction,26,Late_blight:::2.0,Late Blight,Healthy
+MobileNetV2,Feature extraction,78,Early_blight:::203.0,Early Blight,Late Blight
+MobileNetV2,Feature extraction,106,healthy:::30.0,Healthy,Late Blight
+MobileNetV2,Feature extraction,181,healthy:::30.0,Healthy,Early Blight

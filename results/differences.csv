@@ -1,0 +1,6 @@
+Model,Approach,Low,High,Clear difference
+MobileNetV2,Fine-tuning,0.008903133903133909,0.07175428533555916,True
+MobileNetV3Small,Fine-tuning,0.005248159877832115,0.03597963056966924,True
+MobileNetV3Small,Feature extraction,0.00825864798128711,0.04906568988480686,True
+EfficientNetB0,Feature extraction,0.0,0.02795664635702011,False
+MobileNetV2,Feature extraction,0.009481548545498875,0.10548929884778338,True

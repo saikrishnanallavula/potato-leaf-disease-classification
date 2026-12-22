@@ -1,0 +1,152 @@
+{
+  "selected": [
+    "EfficientNetB0",
+    "Fine-tuning",
+    {
+      "unfreeze": 60,
+      "learning_rate": 0.0001,
+      "dropout": 0.2
+    }
+  ],
+  "settings": {
+    "EfficientNetB0 | Fine-tuning": {
+      "unfreeze": 60,
+      "learning_rate": 0.0001,
+      "dropout": 0.2
+    },
+    "MobileNetV2 | Fine-tuning": {
+      "unfreeze": 30,
+      "learning_rate": 0.0001,
+      "dropout": 0.2
+    },
+    "MobileNetV3Small | Fine-tuning": {
+      "unfreeze": 60,
+      "learning_rate": 0.0001,
+      "dropout": 0.2
+    },
+    "MobileNetV3Small | Feature extraction": {
+      "unfreeze": 0,
+      "learning_rate": 0.01,
+      "dropout": 0.5
+    },
+    "EfficientNetB0 | Feature extraction": {
+      "unfreeze": 0,
+      "learning_rate": 0.01,
+      "dropout": 0.2
+    },
+    "MobileNetV2 | Feature extraction": {
+      "unfreeze": 0,
+      "learning_rate": 0.001,
+      "dropout": 0.5
+    }
+  },
+  "random_split_shared_leaves": 0.993101851851852,
+  "class_weights": [
+    0.7166666666666667,
+    0.7166666666666667,
+    4.777777777777778
+  ],
+  "per_class": {
+    "Early Blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    },
+    "Late Blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    },
+    "Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 48.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 648.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 648.0
+    }
+  },
+  "colour": {
+    "Image mean mean": {
+      "Early Blight": 131.10000610351562,
+      "Late Blight": 113.9000015258789,
+      "Healthy": 123.19999694824219
+    },
+    "Image mean std": {
+      "Early Blight": 10.300000190734863,
+      "Late Blight": 11.399999618530273,
+      "Healthy": 10.300000190734863
+    },
+    "Border mean mean": {
+      "Early Blight": 154.5,
+      "Late Blight": 141.3000030517578,
+      "Healthy": 154.60000610351562
+    },
+    "Border mean std": {
+      "Early Blight": 12.399999618530273,
+      "Late Blight": 13.199999809265137,
+      "Healthy": 11.300000190734863
+    },
+    "Border red minus blue mean": {
+      "Early Blight": -4.400000095367432,
+      "Late Blight": 4.900000095367432,
+      "Healthy": 10.899999618530273
+    },
+    "Border red minus blue std": {
+      "Early Blight": 6.400000095367432,
+      "Late Blight": 9.5,
+      "Healthy": 3.5999999046325684
+    }
+  },
+  "split": {
+    "Train images": {
+      "Early Blight": 800,
+      "Late Blight": 800,
+      "Healthy": 120,
+      "Total": 1720
+    },
+    "Train leaves": {
+      "Early Blight": 200,
+      "Late Blight": 200,
+      "Healthy": 30,
+      "Total": 430
+    },
+    "Validation images": {
+      "Early Blight": 100,
+      "Late Blight": 100,
+      "Healthy": 16,
+      "Total": 216
+    },
+    "Validation leaves": {
+      "Early Blight": 25,
+      "Late Blight": 25,
+      "Healthy": 4,
+      "Total": 54
+    },
+    "Test images": {
+      "Early Blight": 100,
+      "Late Blight": 100,
+      "Healthy": 16,
+      "Total": 216
+    },
+    "Test leaves": {
+      "Early Blight": 25,
+      "Late Blight": 25,
+      "Healthy": 4,
+      "Total": 54
+    }
+  }
+}
